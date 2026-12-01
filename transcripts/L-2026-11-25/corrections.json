@@ -1,0 +1,935 @@
+{
+  "date": "2026-11-29",
+  "lesson": "2026-11-25",
+  "source_format": "official-player TXT; displayed start times only; not original VTT",
+  "public_code": "https://github.com/shaharsol/jb-45800-9/tree/6d51bff12cb2737c8192b9d2cffff9db6237af2d/2026-11-25-NodeJS",
+  "parts": [
+    {
+      "part": 1,
+      "source_sha256": "f096720d00e3a68a8bed746db0916f325818b92b2eecf5af2fd99fee140881a5",
+      "clean_sha256": "70caae4b39790ba51c1eb14bc782198b0817b16471ddd2acdeac4dd008603187",
+      "cue_count": 1657,
+      "all_display_times_unchanged": true,
+      "source_unchanged": true
+    },
+    {
+      "part": 2,
+      "source_sha256": "0d00a9c9e73430a2fa34fade80c849fc1fe8819e88b6ff6d92751f2c6739d7ff",
+      "clean_sha256": "8a0bd4566272429cd6ba86c6f87c712fa6b47402b6aed8acded4e0a56e2f7509",
+      "cue_count": 91,
+      "all_display_times_unchanged": true,
+      "source_unchanged": true
+    }
+  ],
+  "changes": [
+    {
+      "part": 1,
+      "display_time": "46:59",
+      "before": "סלחן כמו ג'ונסון או ג'ונסון כמו ג'בא סקריפט. הנה אז בואו נראה לקוחות בלי הזמנות.",
+      "after": "סלחן כמו ג'ונסון או ג'ונסון כמו JavaScript. הנה אז בואו נראה לקוחות בלי הזמנות.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "49:38",
+      "before": "ג'אווה סקריפט בשרת משהו כזה נכון?",
+      "after": "JavaScript בשרת משהו כזה נכון?",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "49:54",
+      "before": "עדיין בטוח עליתם, יודעים שהאו ג אס יש איזה שהיא אימרה ג' אס זה ג'אווה סקריפט בצד של השרת ג'אווה סקריפט התחיל בדפדפן כן.",
+      "after": "עדיין בטוח עליתם, יודעים שהאו ג אס יש איזה שהיא אימרה ג' אס זה JavaScript בצד של השרת JavaScript התחיל בדפדפן כן.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "58:08",
+      "before": "אז עוד לא היה ריאקט אז הפרונט היה איזשהו וניר הג'אווה סקריפט.",
+      "after": "אז עוד לא היה ריאקט אז הפרונט היה איזשהו וניר הJavaScript.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "1:11:20",
+      "before": "השיטה הזאת, שבה דפדפן מנהל ג'אווה סקריפט בתוך האייטם. מה עם ניישם את זה בשרת? זאת אומרת.",
+      "after": "השיטה הזאת, שבה דפדפן מנהל JavaScript בתוך האייטם. מה עם ניישם את זה בשרת? זאת אומרת.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "1:12:08",
+      "before": "מכניסה את כל הקוד של הבקשה לכל סטוק, וברגע שיש משהו שהוא אסיכרוני אז היא מוציאה את הפעולה הסינכרונית לר מערכת הפעלה או קיי כמו שג'אווה סקריפט בדפדפן מעביר את הפעולה הסנכונית לניהול של הדפדפן. אז בנרג אס הוא הוא חזה שהפעולהסינכרונית תעבור לניהול של מערכת הפעלה.",
+      "after": "מכניסה את כל הקוד של הבקשה לכל סטוק, וברגע שיש משהו שהוא אסיכרוני אז היא מוציאה את הפעולה הסינכרונית לר מערכת הפעלה או קיי כמו שJavaScript בדפדפן מעביר את הפעולה הסנכונית לניהול של הדפדפן. אז בנרג אס הוא הוא חזה שהפעולהסינכרונית תעבור לניהול של מערכת הפעלה.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "1:14:01",
+      "before": "אז הרעיון שלו היה כזה מלא בקשות מגיעות לשרת כל בקשה היא בקשה להרצה של ג'אווה סקריפט כלשהו.",
+      "after": "אז הרעיון שלו היה כזה מלא בקשות מגיעות לשרת כל בקשה היא בקשה להרצה של JavaScript כלשהו.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "1:14:12",
+      "before": "הג'אווה סקריפט כל מה סנכרון הוא נשאר בכל סטיק כן, עכשיו הקו סטק מתנהג כל הזמן בקשות של כל מיני כל מיני לקוחות או קיי, אבל כל הזמן שיש מה להריץ מריצים כל הזמן שיש בקשה אסינכרונית מעיפים את זה לליב יו וי הליב יו בי יושב ברמה של הקרם זה מערכת הפעלה והוא זה שמנהל את זה השרת עצמו.",
+      "after": "הJavaScript כל מה סנכרון הוא נשאר בכל סטיק כן, עכשיו הקו סטק מתנהג כל הזמן בקשות של כל מיני כל מיני לקוחות או קיי, אבל כל הזמן שיש מה להריץ מריצים כל הזמן שיש בקשה אסינכרונית מעיפים את זה לליב יו וי הליב יו בי יושב ברמה של הקרם זה מערכת הפעלה והוא זה שמנהל את זה השרת עצמו.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "1:14:53",
+      "before": "אם מישהו אומר לכם שנג'י אס זה ג'אווה סקריפט בשרת אז אתם יכולים להגיד לו לא נור אס זה לא ג אבל סקילס בשרת נוגי אס זה.",
+      "after": "אם מישהו אומר לכם שנג'י אס זה JavaScript בשרת אז אתם יכולים להגיד לו לא נור אס זה לא ג אבל סקילס בשרת נוגי אס זה.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "1:15:10",
+      "before": "בגלל שהאיוונט לוק מה אם הנדוניה שזה ג'אווה סקריפט?",
+      "after": "בגלל שהאיוונט לוק מה אם הנדוניה שזה JavaScript?",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "1:15:15",
+      "before": "אז אמר יאללה שיכתבו בג'אווה סקריפט לא הג'ה סקריפט מינורית האיוונטופ זה הביגד דיל בסדר זה הביג דיל.",
+      "after": "אז אמר יאללה שיכתבו בJavaScript לא הג'ה סקריפט מינורית האיוונטופ זה הביגד דיל בסדר זה הביג דיל.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "1:15:27",
+      "before": "בגדול היום הוא מודה שהוא מצטער שזה בג'אווה סקריפט.",
+      "after": "בגדול היום הוא מודה שהוא מצטער שזה בJavaScript.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "1:15:47",
+      "before": "קורח שנוצר מעווינטו באק עם הג'אווה סקריפט בסדר אז צריך להשתמש בג'אווה סקריפט בסדר.",
+      "after": "קורח שנוצר מעווינטו באק עם הJavaScript בסדר אז צריך להשתמש בJavaScript בסדר.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "1:15:56",
+      "before": "אגב, כדי להריץ את המסקריפט הוא לקח מנוע קיים של ג'אווה סקריפט שנמצא בדפדפן של גוגל כרום.",
+      "after": "אגב, כדי להריץ את המסקריפט הוא לקח מנוע קיים של JavaScript שנמצא בדפדפן של גוגל כרום.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "1:16:38",
+      "before": "לא כי האנטרופוס בא עם הג'אווה סקריפט.",
+      "after": "לא כי האנטרופוס בא עם הJavaScript.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "1:21:34",
+      "before": "אז ככה זה נרגייס בטייפ סקריפט או משהו כזה?",
+      "after": "אז ככה זה נרגייס בTypeScript או משהו כזה?",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "1:24:54",
+      "before": "שימו לב אותו דבר בדיוק. למה? כי זה אותו מנוע. זה אותו מנוע של ג'אווה סקריפט שנמצא גם בדפדפן בגוגל חום ספציפית ואותו דבר אותו מנועד זה הסקר גם פה בדיוק בסדר.",
+      "after": "שימו לב אותו דבר בדיוק. למה? כי זה אותו מנוע. זה אותו מנוע של JavaScript שנמצא גם בדפדפן בגוגל חום ספציפית ואותו דבר אותו מנועד זה הסקר גם פה בדיוק בסדר.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "1:25:07",
+      "before": "זה אותה ג'אווה סקריפט סבבה. כמובן שיש לה טיפה שיניים עכשיו. אגב, למשק הזה קורה עם ריפל אר אי פי, אל שאני אף פעם לא זוכר מה הרשת אבות.",
+      "after": "זה אותה JavaScript סבבה. כמובן שיש לה טיפה שיניים עכשיו. אגב, למשק הזה קורה עם ריפל אר אי פי, אל שאני אף פעם לא זוכר מה הרשת אבות.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "1:25:29",
+      "before": "כי הרבה פעמים אתם רוצים לבדוק משהו בג'בה סקריפט.",
+      "after": "כי הרבה פעמים אתם רוצים לבדוק משהו בJavaScript.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "1:25:34",
+      "before": "אז הרבה פעמים אני הייתי נכנס לפה, מעביר את עצמי לקונסול, ופתאום יש לי פה לכתוב קוד בג'בה סקריפט.",
+      "after": "אז הרבה פעמים אני הייתי נכנס לפה, מעביר את עצמי לקונסול, ופתאום יש לי פה לכתוב קוד בJavaScript.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "1:26:49",
+      "before": "נהוג אני גם יורד מטייפ סקריפט. אנחנו חוזרים קצת לג'אווה סקריפט. בסדר.",
+      "after": "נהוג אני גם יורד מTypeScript. אנחנו חוזרים קצת לJavaScript. בסדר.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "1:29:02",
+      "before": "קוד בג'אווה סקריפט שהוא לכאורה תקין.",
+      "after": "קוד בJavaScript שהוא לכאורה תקין.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "1:29:38",
+      "before": "בסדר, בוא נעשה. אלט זוכר שבג'אווה סקריפט בדפדפן? אנחנו יכולים לעשות קונסולגה יכולים לעשות את הלב נכון? בוא נעשה הלב.",
+      "after": "בסדר, בוא נעשה. אלט זוכר שבJavaScript בדפדפן? אנחנו יכולים לעשות קונסולגה יכולים לעשות את הלב נכון? בוא נעשה הלב.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "1:30:21",
+      "before": "הלל זה משהו של אובייקט ווינדוף בדפד בג'אווה סקריפט? כן. מסתבר שהגאווה סקריפט לא לא. מה זה מסתבר, אפשר היה ללמוד את זה מלכתחילה, אבל זה לא טרחתי לעצור איתכם על זה. והג'אווה סקריפט והדפדפן יש אובייקט שנקרא ווינדו.",
+      "after": "הלל זה משהו של אובייקט ווינדוף בדפד בJavaScript? כן. מסתבר שהגאווה סקריפט לא לא. מה זה מסתבר, אפשר היה ללמוד את זה מלכתחילה, אבל זה לא טרחתי לעצור איתכם על זה. והJavaScript והדפדפן יש אובייקט שנקרא ווינדו.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "1:30:36",
+      "before": "בג'אווה סקריפט פונקציה לא יכולה להיות קיימת.",
+      "after": "בJavaScript פונקציה לא יכולה להיות קיימת.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "1:31:26",
+      "before": "לתקשר עם הדפדפן הווינדוס, האובייקט בג'ובס ה' שמאפשר לתקשר עם הדפדפן זה היה חלון אם אני ג'אווה סקריפט אזווינדוז זה החלון שמריץ אותי. אני יכול ככה לתקשר איתו בסדר? אם אני אסתכל על אובייקט ווינד או בדפדפן.",
+      "after": "לתקשר עם הדפדפן הווינדוס, האובייקט בג'ובס ה' שמאפשר לתקשר עם הדפדפן זה היה חלון אם אני JavaScript אזווינדוז זה החלון שמריץ אותי. אני יכול ככה לתקשר איתו בסדר? אם אני אסתכל על אובייקט ווינד או בדפדפן.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "1:32:18",
+      "before": "אמא הבנת לא, אבל מבחינת הג'בה סקריפט הג'בה סקריפט היה מוכן בתוך דפדפן. ואיך הוא היה מתקשר איתו והמציאו אותו בקט ווינדור או קיי. עכשיו הג'אווה סטריפ מוחל בתוך.",
+      "after": "אמא הבנת לא, אבל מבחינת הJavaScript הJavaScript היה מוכן בתוך דפדפן. ואיך הוא היה מתקשר איתו והמציאו אותו בקט ווינדור או קיי. עכשיו הג'אווה סטריפ מוחל בתוך.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "1:39:48",
+      "before": "מה שנקרא פרוססט נקודה אר ג וי.",
+      "after": "מה שנקרא process.argv.",
+      "evidence": "matching_public_course_code; argv additionally corroborated by independent local audio ASR"
+    },
+    {
+      "part": 1,
+      "display_time": "1:44:00",
+      "before": "יצר מצב כן או ג'ס יצר מצב שמספיק חלב ג'אווה סקריפט.",
+      "after": "יצר מצב כן או ג'ס יצר מצב שמספיק חלב JavaScript.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "2:06:55",
+      "before": "ושימו לב שזה אובייקט ג'אווה סקריפט. אני אן וי שמכיל המון המון מידע.",
+      "after": "ושימו לב שזה אובייקט JavaScript. אני אן וי שמכיל המון המון מידע.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "2:21:02",
+      "before": "בעצם כבר עשינו ריהאקט נכון? אתם מכירים את אקסיוס, נכון יפה.",
+      "after": "בעצם כבר עשינו ריהאקט נכון? אתם מכירים את Axios, נכון יפה.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "2:21:36",
+      "before": "יודע מה אני אתן לזה קודם, איזה שהיא הקדמה, כשלקחו את הג'אווה סקריפט לשרת נאלצו לקחת את השרת. כן, בגלל האוונטום בזמן הגאוה סקריפט.",
+      "after": "יודע מה אני אתן לזה קודם, איזה שהיא הקדמה, כשלקחו את הJavaScript לשרת נאלצו לקחת את השרת. כן, בגלל האוונטום בזמן הגאוה סקריפט.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "2:23:06",
+      "before": "ג'אווה סקריפט.",
+      "after": "JavaScript.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "2:25:56",
+      "before": "לעשות הרמה הרמה להנחתה על האקסיוס שהאקסיוס הוא מאוד חיצוני בסדר אז בואו בכלל נראה איך מתעסקים עוד בפנימי או קי בסדר בבקשה אז בואו נעשה את זה.",
+      "after": "לעשות הרמה הרמה להנחתה על הAxios שהAxios הוא מאוד חיצוני בסדר אז בואו בכלל נראה איך מתעסקים עוד בפנימי או קי בסדר בבקשה אז בואו נעשה את זה.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "2:29:37",
+      "before": "אין לי פה כלום בזה, השיחות בינינו עוד 24 אין לי קומון ג'ס.",
+      "after": "אין לי פה כלום בזה, השיחות בינינו עוד 24 אין לי CommonJS.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "2:34:47",
+      "before": "בסדר, אז סליחה על כל ההוו הא? הבעיה הייתה בעיה. הבאג היה נקודה, פסיק בסדר עוד פעם נקודה, פסיק בג'אווה סקריפט חייבים לפני זה המקום היחיד שחייבים נקודת פסיק כי הוא לא יודע לפנח את זה, הוא מבחינתו אומר.",
+      "after": "בסדר, אז סליחה על כל ההוו הא? הבעיה הייתה בעיה. הבאג היה נקודה, פסיק בסדר עוד פעם נקודה, פסיק בJavaScript חייבים לפני זה המקום היחיד שחייבים נקודת פסיק כי הוא לא יודע לפנח את זה, הוא מבחינתו אומר.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "2:35:40",
+      "before": "הבאתי קוד, עשיתי בעצם עשיתי סוג של אימפורט לאיזה שהיא פונקציה שלא הייתה קיימת קודם. אם אני אקח את התוכנית הזאת לג'אווה סקריפט של דפדפן זה לא יעבוד, הדבר הזה לא קיים בדפדפנים זה רק לנורג'ס.",
+      "after": "הבאתי קוד, עשיתי בעצם עשיתי סוג של אימפורט לאיזה שהיא פונקציה שלא הייתה קיימת קודם. אם אני אקח את התוכנית הזאת לJavaScript של דפדפן זה לא יעבוד, הדבר הזה לא קיים בדפדפנים זה רק לנורג'ס.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "2:36:29",
+      "before": "מודולים בנורגי אס שיוכלו לשמש תוכניות אחרות. בסדר, אז למשל אני עכשיו רוצה לקחת את הפט שעשיתי ולהחליף אותו באקסיוס בסדר.",
+      "after": "מודולים בנורגי אס שיוכלו לשמש תוכניות אחרות. בסדר, אז למשל אני עכשיו רוצה לקחת את הפט שעשיתי ולהחליף אותו בAxios בסדר.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "2:38:01",
+      "before": "כשכל משהו מכיל זה תיעוד של הדיפנד סיס שהתוכנית הזאת צריכה, הוא התקין אקסיוס מגרסה מסויימת. תכף נדבר על זה יותר בפירוט.",
+      "after": "כשכל משהו מכיל זה תיעוד של הדיפנד סיס שהתוכנית הזאת צריכה, הוא התקין Axios מגרסה מסויימת. תכף נדבר על זה יותר בפירוט.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "2:39:06",
+      "before": "עכשיו אני לא צריך יותר להשתמש בפאש. במקום זה אני אשים, אני אשתמש אני ארצה להשתמש באקסיוס או קיי אתם כבר זוכרים שמאקסיוס המפרק דיטה.",
+      "after": "עכשיו אני לא צריך יותר להשתמש בפאש. במקום זה אני אשים, אני אשתמש אני ארצה להשתמש בAxios או קיי אתם כבר זוכרים שמAxios המפרק דיטה.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "2:39:37",
+      "before": "כן ומה אני צריך לעשות אימפורט אקסיוס?",
+      "after": "כן ומה אני צריך לעשות אימפורט Axios?",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "2:39:40",
+      "before": "אז קורנסט אקסיוס שווה לריפוי.",
+      "after": "אז קורנסט Axios שווה לריפוי.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "2:41:18",
+      "before": "אז הנה אני לא צריך יותרפט שאני מעדיף לעבוד עם אקסיוס. מה זה אומר, זה אומר שאני צריך להתקין אותו? זה אומר שחייב לקובץ כן ג'יימס חייב להיות לי קובץ ספציפון שמתאר באיזה דיפנדנס איזה תוכן שלי משתמשת?",
+      "after": "אז הנה אני לא צריך יותרפט שאני מעדיף לעבוד עם Axios. מה זה אומר, זה אומר שאני צריך להתקין אותו? זה אומר שחייב לקובץ כן ג'יימס חייב להיות לי קובץ ספציפון שמתאר באיזה דיפנדנס איזה תוכן שלי משתמשת?",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "2:42:30",
+      "before": "זה קבצים שהם זה מה שאנחנו צריכים, אנחנו צריכים את הרישום של התוכנית שלנו תלויה באקסס צריכת אקססיות בשביל לרוץ אנחנו לא צריכים את הקוד של אקסיוס. מי שרוצה להשתמש בה באחריותו, להריץ סטמפל אינסולין ולדאוג שלא אקסס.",
+      "after": "זה קבצים שהם זה מה שאנחנו צריכים, אנחנו צריכים את הרישום של התוכנית שלנו תלויה באקסס צריכת אקססיות בשביל לרוץ אנחנו לא צריכים את הקוד של Axios. מי שרוצה להשתמש בה באחריותו, להריץ סטמפל אינסולין ולדאוג שלא אקסס.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "2:43:35",
+      "before": "בגלל שנוצר לי המנגנון הזה של קומון ג'ס, אז פתאום אני יכול לעשות.",
+      "after": "בגלל שנוצר לי המנגנון הזה של CommonJS, אז פתאום אני יכול לעשות.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "2:45:52",
+      "before": "לא אז מה שאני צריך לעשות זה פה, להגיד שאני בכלל מייצר את זה. לא טרחתי להגיד את זה. אוקיי, עכשיו אתם כבר מכירים ריאקט בזה שזה אקספורט ונורא פשוט כן. וטייפ סקריפט. פעם זה היה נראה ככה הייתי כותב מודול.",
+      "after": "לא אז מה שאני צריך לעשות זה פה, להגיד שאני בכלל מייצר את זה. לא טרחתי להגיד את זה. אוקיי, עכשיו אתם כבר מכירים ריאקט בזה שזה אקספורט ונורא פשוט כן. וTypeScript. פעם זה היה נראה ככה הייתי כותב מודול.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "2:47:39",
+      "before": "אבל מאוד סביר להניח שאתם תפתחו תוכניות אנרגטי, אז יותר מיושנות ואתם תראו את את הדבר הזה וגם אתם תראו את הדבר הזה הריקואי הזה. כן ברור לכם שבעתיד זה משתנה. בשיטה המודרנית זה משתנה לאינפורט ולאקספורט או קי ובגלל זה אני גם לא עשיתי. טייפ סקריפט צריך שתראו את הדברים האלה בסדר?",
+      "after": "אבל מאוד סביר להניח שאתם תפתחו תוכניות אנרגטי, אז יותר מיושנות ואתם תראו את את הדבר הזה וגם אתם תראו את הדבר הזה הריקואי הזה. כן ברור לכם שבעתיד זה משתנה. בשיטה המודרנית זה משתנה לאינפורט ולאקספורט או קי ובגלל זה אני גם לא עשיתי. TypeScript צריך שתראו את הדברים האלה בסדר?",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "2:48:04",
+      "before": "הוא לא היה מקבל את הריבוע היה נכון או שהוא היה מקבל את הריבוע? מה זה אם היית כותב בצורת טייפ סקריפט, וואן מקבל את הריקווי או לא מקבל את הריקו הזה?",
+      "after": "הוא לא היה מקבל את הריבוע היה נכון או שהוא היה מקבל את הריבוע? מה זה אם היית כותב בצורת TypeScript, וואן מקבל את הריקווי או לא מקבל את הריקו הזה?",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "2:48:38",
+      "before": "כשאני כותב בנורד אני הרבה פעמים ירצה כמו שאלמוג אמר אני לא רוצה עכשיו להמציא גלגלים מחדש כשאני נכנס לטמבוריה כאילו תביא לי דברים מוכנים כאילו אוקיי אז בוא נראה קצת איך מסתכלים על פאק ג'ים אז בואו נגיד שיש לי את אקסיוס.",
+      "after": "כשאני כותב בנורד אני הרבה פעמים ירצה כמו שאלמוג אמר אני לא רוצה עכשיו להמציא גלגלים מחדש כשאני נכנס לטמבוריה כאילו תביא לי דברים מוכנים כאילו אוקיי אז בוא נראה קצת איך מסתכלים על פאק ג'ים אז בואו נגיד שיש לי את Axios.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "2:52:27",
+      "before": "חוקיר ספריה בשם צ'אנס.",
+      "after": "חוקיר ספריה בשם Chance.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "2:58:48",
+      "before": "אז בואו נגיד שאני אחפש פה את צ'אנס.",
+      "after": "אז בואו נגיד שאני אחפש פה את Chance.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "2:59:16",
+      "before": "הזה אני אתקין לי את הצ'אנס. בוא נראה איך מתקינים אותו.",
+      "after": "הזה אני אתקין לי את הChance. בוא נראה איך מתקינים אותו.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "2:59:37",
+      "before": "בוא נראה איך משתמשים בצ'אנס.",
+      "after": "בוא נראה איך משתמשים בChance.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "3:00:17",
+      "before": "אז עדכנתי צ'אנס למה אני פה? תיעוד של איך להשתמש בה.",
+      "after": "אז עדכנתי Chance למה אני פה? תיעוד של איך להשתמש בה.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "3:01:03",
+      "before": "ואני מייצר ניו אינסטנט מהקלס הזה לתוך משתנה בשם צ'אנס. בסדר, עכשיו יש לי את צ'אנס, בסדר?",
+      "after": "ואני מייצר ניו אינסטנט מהקלס הזה לתוך משתנה בשם Chance. בסדר, עכשיו יש לי את Chance, בסדר?",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "3:26:59",
+      "before": "שהוא קומון ג' אס כדי להבדיל השאלה אם אני עושה מודול אקספורט או אקספורט של או קיי זה ההבדל.",
+      "after": "שהוא CommonJS כדי להבדיל השאלה אם אני עושה module.exports או אקספורט של או קיי זה ההבדל.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "3:27:09",
+      "before": "עם השנים, עם השנים הקומון ג אס קרנויה ירדה ועברו להשתמש במודל אחר שנקרא אס אם בסדר עם השנים ג'אווה סקריפט בעצמה הכניסה מודל של אימבור.",
+      "after": "עם השנים, עם השנים הקומון ג אס קרנויה ירדה ועברו להשתמש במודל אחר שנקרא אס אם בסדר עם השנים JavaScript בעצמה הכניסה מודל של אימבור.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 1,
+      "display_time": "3:47:04",
+      "before": "באמת בג'אווה סקריפט זה לא השבר את הקוד.",
+      "after": "באמת בJavaScript זה לא השבר את הקוד.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 2,
+      "display_time": "03:05",
+      "before": "אני אגיד לו אין פי אם ארבד מה שאני אומר לו אנ פי אמ עבדייט אז הוא אמור לעבור על כל הרשימה דיפנד סיס ולראות האם הוא יכול לעלות לגרסאות זה זאת השיטה שלי כן להתקדם בגרסאות לא לתת לו את בסדר שאתה רוצה לעשות לו אפקט גם תהרוס שם ככה.",
+      "after": "אני אגיד לו אין פי אם ארבד מה שאני אומר לו npm update אז הוא אמור לעבור על כל הרשימה דיפנד סיס ולראות האם הוא יכול לעלות לגרסאות זה זאת השיטה שלי כן להתקדם בגרסאות לא לתת לו את בסדר שאתה רוצה לעשות לו אפקט גם תהרוס שם ככה.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 2,
+      "display_time": "04:22",
+      "before": "בגדול, אנחנו רוב הזמן אנחנו נהיה צרכנים שלכם, אנחנו רואים, יש שם הרבה פקדים, אקסיוס אקספרס מלנת, אלפים בסדר, אבל.",
+      "after": "בגדול, אנחנו רוב הזמן אנחנו נהיה צרכנים שלכם, אנחנו רואים, יש שם הרבה פקדים, Axios אקספרס מלנת, אלפים בסדר, אבל.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 2,
+      "display_time": "04:44",
+      "before": "זה אפילו מקבל משני משמעות בטייפ סקריפט.",
+      "after": "זה אפילו מקבל משני משמעות בTypeScript.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 2,
+      "display_time": "06:39",
+      "before": "גם כשאנחנו מייבאים אן בי, אם זה ג'אווה סקריפט בסדר.",
+      "after": "גם כשאנחנו מייבאים אן בי, אם זה JavaScript בסדר.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 2,
+      "display_time": "06:47",
+      "before": "הוא נועד לאפשר יבוא קוד להנות לנהד זה ג'אווה סקריפט בסדר. אף אחד לא אמר לי אל תכתוב את הקוד שלך בטקסט סקריפט. התוצר של התוצר של טייפ סקריפט זה ג'אווה סקריפט.",
+      "after": "הוא נועד לאפשר יבוא קוד להנות לנהד זה JavaScript בסדר. אף אחד לא אמר לי אל תכתוב את הקוד שלך בטקסט סקריפט. התוצר של התוצר של TypeScript זה JavaScript.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 2,
+      "display_time": "07:06",
+      "before": "טייפ סקריפט בסדר.",
+      "after": "TypeScript בסדר.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 2,
+      "display_time": "07:54",
+      "before": "אגב, באנ פי אם כן, אפשר לפבלש טייפ סקריפט.",
+      "after": "אגב, באנ פי אם כן, אפשר לפבלש TypeScript.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    },
+    {
+      "part": 2,
+      "display_time": "08:07",
+      "before": "זה לא הוא יעשה יעשה אתם תעשו מה אתם תכתבו קוד בטריפט מה שאתה תבלשו זה הקוד בג'אווה סקריפט בסדר.",
+      "after": "זה לא הוא יעשה יעשה אתם תעשו מה אתם תכתבו קוד בטריפט מה שאתה תבלשו זה הקוד בJavaScript בסדר.",
+      "evidence": "unambiguous technical spelling in matching public course code/context"
+    }
+  ],
+  "audio_review": {
+    "full_audio_review": false,
+    "human_listening_performed": false,
+    "checks": [
+      {
+        "part": 1,
+        "start_seconds": 5975,
+        "duration_seconds": 95,
+        "method": "independent_local_ASR_of_audio_excerpt_not_human_listening",
+        "label": "process-argv",
+        "rows": [
+          {
+            "start_source_seconds": 5977.06,
+            "end_source_seconds": 5985.16,
+            "text": " ואני אעשה פה console.log"
+          },
+          {
+            "start_source_seconds": 5985.16,
+            "end_source_seconds": 5989.85,
+            "text": " למה שאני תקרא process.argv"
+          },
+          {
+            "start_source_seconds": 5989.85,
+            "end_source_seconds": 5991.91,
+            "text": " בואו נראה מה אנחנו מקבלים"
+          },
+          {
+            "start_source_seconds": 5991.91,
+            "end_source_seconds": 5996.51,
+            "text": " ואני אריץ"
+          },
+          {
+            "start_source_seconds": 5996.51,
+            "end_source_seconds": 5999.99,
+            "text": " node"
+          },
+          {
+            "start_source_seconds": 5999.99,
+            "end_source_seconds": 6001.59,
+            "text": " app.js"
+          },
+          {
+            "start_source_seconds": 6001.59,
+            "end_source_seconds": 6004.89,
+            "text": " ושימו לב מה קיבלתי"
+          },
+          {
+            "start_source_seconds": 6004.89,
+            "end_source_seconds": 6006.03,
+            "text": " בארגווי"
+          },
+          {
+            "start_source_seconds": 6006.03,
+            "end_source_seconds": 6009.05,
+            "text": " את כל הפיילים"
+          },
+          {
+            "start_source_seconds": 6009.05,
+            "end_source_seconds": 6009.73,
+            "text": " ואת כל ה..."
+          },
+          {
+            "start_source_seconds": 6009.73,
+            "end_source_seconds": 6011.99,
+            "text": " לא, לא, לא, קיבלתי מערך"
+          },
+          {
+            "start_source_seconds": 6011.99,
+            "end_source_seconds": 6012.79,
+            "text": " עם שני דברים"
+          },
+          {
+            "start_source_seconds": 6012.79,
+            "end_source_seconds": 6017.71,
+            "text": " הדבר הראשון זה התוכנית שהריצה אותי"
+          },
+          {
+            "start_source_seconds": 6017.71,
+            "end_source_seconds": 6020.99,
+            "text": " והדבר השני זה מי אני"
+          },
+          {
+            "start_source_seconds": 6020.99,
+            "end_source_seconds": 6024.91,
+            "text": " שימו לב, זה בעצם הפקודה הזאת"
+          },
+          {
+            "start_source_seconds": 6024.91,
+            "end_source_seconds": 6026.53,
+            "text": " האיברים של הפקודה הזאת"
+          },
+          {
+            "start_source_seconds": 6026.53,
+            "end_source_seconds": 6028.37,
+            "text": " בצורה יותר מפורטת"
+          },
+          {
+            "start_source_seconds": 6028.37,
+            "end_source_seconds": 6030.43,
+            "text": " Node זה זה"
+          },
+          {
+            "start_source_seconds": 6030.43,
+            "end_source_seconds": 6034.8,
+            "text": " App.js זה הנתיב האבסולוטי שלו במחשב"
+          },
+          {
+            "start_source_seconds": 6034.8,
+            "end_source_seconds": 6037.96,
+            "text": " אוקיי? עכשיו שימו לב משהו יותר מעניין"
+          },
+          {
+            "start_source_seconds": 6037.96,
+            "end_source_seconds": 6040.86,
+            "text": " אם אני אכתוב Node.js App.js"
+          },
+          {
+            "start_source_seconds": 6040.86,
+            "end_source_seconds": 6042.08,
+            "text": " ואני אכתוב פה סתם Hello"
+          },
+          {
+            "start_source_seconds": 6042.08,
+            "end_source_seconds": 6046.51,
+            "text": " אז זה יתקבל בתור פרמטר"
+          },
+          {
+            "start_source_seconds": 6046.51,
+            "end_source_seconds": 6049.39,
+            "text": " ומנכתוב hello world"
+          },
+          {
+            "start_source_seconds": 6049.39,
+            "end_source_seconds": 6053.53,
+            "text": " ספיטם יש לי פה"
+          },
+          {
+            "start_source_seconds": 6053.53,
+            "end_source_seconds": 6054.03,
+            "text": " אוקיי?"
+          },
+          {
+            "start_source_seconds": 6055.03,
+            "end_source_seconds": 6057.41,
+            "text": " כשאני מריץ תוכנית נוד אני יכול להוסיף"
+          },
+          {
+            "start_source_seconds": 6057.41,
+            "end_source_seconds": 6059.25,
+            "text": " בשורת הרצאה מה שאני רוצה"
+          },
+          {
+            "start_source_seconds": 6059.25,
+            "end_source_seconds": 6061.55,
+            "text": " והתוכנית יכולה"
+          },
+          {
+            "start_source_seconds": 6061.55,
+            "end_source_seconds": 6063.57,
+            "text": " לשאוב את המידע הזה על ידי תקשורת"
+          },
+          {
+            "start_source_seconds": 6063.57,
+            "end_source_seconds": 6065.05,
+            "text": " עם הפרוסס נקודה argv"
+          },
+          {
+            "start_source_seconds": 6065.05,
+            "end_source_seconds": 6066.37,
+            "text": " אוקיי?"
+          }
+        ]
+      },
+      {
+        "part": 2,
+        "start_seconds": 11,
+        "duration_seconds": 35,
+        "method": "independent_local_ASR_of_audio_excerpt_not_human_listening",
+        "label": "semver-terms",
+        "rows": [
+          {
+            "start_source_seconds": 11.0,
+            "end_source_seconds": 13.44,
+            "text": " meaning, בוא נראה"
+          },
+          {
+            "start_source_seconds": 13.44,
+            "end_source_seconds": 17.24,
+            "text": " to do not set left"
+          },
+          {
+            "start_source_seconds": 17.24,
+            "end_source_seconds": 19.12,
+            "text": " mod 0 to this, which generally means"
+          },
+          {
+            "start_source_seconds": 19.12,
+            "end_source_seconds": 20.84,
+            "text": " minor and patch, כן, צדקתי"
+          },
+          {
+            "start_source_seconds": 20.84,
+            "end_source_seconds": 24.53,
+            "text": " only patch, אז"
+          },
+          {
+            "start_source_seconds": 24.53,
+            "end_source_seconds": 26.71,
+            "text": " אם אני עושה את זה"
+          },
+          {
+            "start_source_seconds": 26.71,
+            "end_source_seconds": 28.57,
+            "text": " זה אומר שאני לא מרשה לו להביא לי"
+          },
+          {
+            "start_source_seconds": 28.57,
+            "end_source_seconds": 30.67,
+            "text": " את 1.1.0, נכון? בוא נראה"
+          },
+          {
+            "start_source_seconds": 30.67,
+            "end_source_seconds": 32.53,
+            "text": " אם אני אתקין, אצא פה save"
+          },
+          {
+            "start_source_seconds": 32.53,
+            "end_source_seconds": 43.98,
+            "text": " בלי לגרסה"
+          },
+          {
+            "start_source_seconds": 43.98,
+            "end_source_seconds": 45.82,
+            "text": " 1.0.0"
+          }
+        ]
+      },
+      {
+        "part": 2,
+        "start_seconds": 373,
+        "duration_seconds": 60,
+        "method": "independent_local_ASR_of_audio_excerpt_not_human_listening",
+        "label": "homework-typescript-1",
+        "rows": [
+          {
+            "start_source_seconds": 373.02,
+            "end_source_seconds": 379.22,
+            "text": " אז בואו נסיים פה"
+          },
+          {
+            "start_source_seconds": 379.22,
+            "end_source_seconds": 382.12,
+            "text": " מה שאני כן"
+          },
+          {
+            "start_source_seconds": 382.12,
+            "end_source_seconds": 384.04,
+            "text": " אבקש מכם בשיעור הבית"
+          },
+          {
+            "start_source_seconds": 384.04,
+            "end_source_seconds": 387.04,
+            "text": " זה"
+          },
+          {
+            "start_source_seconds": 387.04,
+            "end_source_seconds": 388.58,
+            "text": " לפבלש"
+          },
+          {
+            "start_source_seconds": 388.58,
+            "end_source_seconds": 392.0,
+            "text": " npm package בתייפ סקליפט"
+          },
+          {
+            "start_source_seconds": 392.0,
+            "end_source_seconds": 395.49,
+            "text": " תשימו לב"
+          },
+          {
+            "start_source_seconds": 395.49,
+            "end_source_seconds": 397.09,
+            "text": " יש פה קאץ'"
+          },
+          {
+            "start_source_seconds": 397.09,
+            "end_source_seconds": 399.89,
+            "text": " גם כשאנחנו מייבאים"
+          },
+          {
+            "start_source_seconds": 399.89,
+            "end_source_seconds": 400.83,
+            "text": " npm"
+          },
+          {
+            "start_source_seconds": 400.83,
+            "end_source_seconds": 403.21,
+            "text": " זה javascript"
+          },
+          {
+            "start_source_seconds": 403.21,
+            "end_source_seconds": 404.35,
+            "text": " בסדר?"
+          },
+          {
+            "start_source_seconds": 404.71,
+            "end_source_seconds": 408.91,
+            "text": " הוא נועד לאפשר"
+          },
+          {
+            "start_source_seconds": 408.91,
+            "end_source_seconds": 410.79,
+            "text": " יבוא קוד לנוד ונוד זה"
+          },
+          {
+            "start_source_seconds": 410.79,
+            "end_source_seconds": 412.27,
+            "text": " ג'באסקריפט בסדר"
+          },
+          {
+            "start_source_seconds": 412.27,
+            "end_source_seconds": 415.29,
+            "text": " אף אחד לא אמר לי אל תכתוב את הקוד שלך בטייפסקריפט"
+          },
+          {
+            "start_source_seconds": 415.29,
+            "end_source_seconds": 416.87,
+            "text": " והתוצר של"
+          },
+          {
+            "start_source_seconds": 416.87,
+            "end_source_seconds": 419.19,
+            "text": " התוצר של טייפסקריפט"
+          },
+          {
+            "start_source_seconds": 419.19,
+            "end_source_seconds": 419.95,
+            "text": " זה ג'באסקריפט"
+          },
+          {
+            "start_source_seconds": 419.95,
+            "end_source_seconds": 422.63,
+            "text": " זאת אומרת שאני יכול לכתוב"
+          },
+          {
+            "start_source_seconds": 422.63,
+            "end_source_seconds": 424.03,
+            "text": " קוד"
+          },
+          {
+            "start_source_seconds": 424.03,
+            "end_source_seconds": 426.31,
+            "text": " בטייפסקריפט"
+          },
+          {
+            "start_source_seconds": 426.31,
+            "end_source_seconds": 427.19,
+            "text": " בסדר"
+          },
+          {
+            "start_source_seconds": 427.19,
+            "end_source_seconds": 432.97,
+            "text": " והפוך טוב"
+          }
+        ]
+      },
+      {
+        "part": 2,
+        "start_seconds": 474,
+        "duration_seconds": 50,
+        "method": "independent_local_ASR_of_audio_excerpt_not_human_listening",
+        "label": "homework-typescript-2",
+        "rows": [
+          {
+            "start_source_seconds": 474.0,
+            "end_source_seconds": 479.32,
+            "text": " אגב, ב-npm כן אפשר לפבלש טייפסקריפט, אוקיי?"
+          },
+          {
+            "start_source_seconds": 480.04,
+            "end_source_seconds": 485.52,
+            "text": " אבל אז אני אהיה חייב לקרוא את זה רק מטייפסקריפט, בסדר?"
+          },
+          {
+            "start_source_seconds": 486.3,
+            "end_source_seconds": 488.5,
+            "text": " אנחנו רוצים שהוא יעשה לזה אמרה מטייפסקריפט."
+          },
+          {
+            "start_source_seconds": 488.52,
+            "end_source_seconds": 492.64,
+            "text": " לא, זה לא הוא יעשה, אתם תעשו, אתם תכתבו קוד בטייפסקריפט,"
+          },
+          {
+            "start_source_seconds": 492.7,
+            "end_source_seconds": 495.44,
+            "text": " מה שתפבלשו זה את הקוד בג'אבה סקריפט, בסדר?"
+          },
+          {
+            "start_source_seconds": 496.58,
+            "end_source_seconds": 497.02,
+            "text": " סבבה."
+          },
+          {
+            "start_source_seconds": 498.16,
+            "end_source_seconds": 503.22,
+            "text": " טוב, אז בואו נעשה קומיט לזה, npm, finish, תביא שיעור הבא,"
+          },
+          {
+            "start_source_seconds": 503.22,
+            "end_source_seconds": 504.22,
+            "text": " אנחנו מתחילים שערתים"
+          },
+          {
+            "start_source_seconds": 504.22,
+            "end_source_seconds": 513.17,
+            "text": " אז רגע שורי בית אני אשלח לכם בצורה יותר מסודרת"
+          },
+          {
+            "start_source_seconds": 513.17,
+            "end_source_seconds": 515.19,
+            "text": " אם לא לילה אז מחר"
+          },
+          {
+            "start_source_seconds": 515.19,
+            "end_source_seconds": 516.11,
+            "text": " אתה תזכיר לי"
+          },
+          {
+            "start_source_seconds": 516.11,
+            "end_source_seconds": 520.93,
+            "text": " שמות"
+          },
+          {
+            "start_source_seconds": 520.93,
+            "end_source_seconds": 522.85,
+            "text": " שמות"
+          },
+          {
+            "start_source_seconds": 522.85,
+            "end_source_seconds": 523.79,
+            "text": " רגע בואו נעשה שמות באמת"
+          }
+        ]
+      }
+    ]
+  }
+}

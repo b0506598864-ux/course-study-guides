@@ -1,0 +1,529 @@
+{
+  "changes": [
+    {
+      "part": 1,
+      "display_time": "12:16",
+      "before": "שיעור קודם עשינו אס קיו אל.",
+      "after": "שיעור קודם עשינו SQL.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "16:41",
+      "before": "אס קיו אל היא שפה מאוד מאוד מאוד דומה לאנגלית. זה ממש כיף.",
+      "after": "SQL היא שפה מאוד מאוד מאוד דומה לאנגלית. זה ממש כיף.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "28:29",
+      "before": "אנחנו לא נעשה המון אס קיו אל מעכשיו והלאה אנחנו לומדים את זה עכשיו.",
+      "after": "אנחנו לא נעשה המון SQL מעכשיו והלאה אנחנו לומדים את זה עכשיו.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "29:16",
+      "before": "הכלים האלה מייצרים אס קיו אל בעקבות הקוד שאנחנו כותבים מתקשרים עם הדאטה בייס באס קיו אל, אבל אנחנו לא נדרשים ולא נאלצים לכתוב הסכם.",
+      "after": "הכלים האלה מייצרים SQL בעקבות הקוד שאנחנו כותבים מתקשרים עם הדאטה בייס בSQL, אבל אנחנו לא נדרשים ולא נאלצים לכתוב הסכם.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "29:40",
+      "before": "אם אנחנו נתקלים בדאטה ואנחנו רוצים לתקשר איתו, אז אין לנו דרך אחרת לעשות את זה, פרט לעשות את זה באס קיו אל.",
+      "after": "אם אנחנו נתקלים בדאטה ואנחנו רוצים לתקשר איתו, אז אין לנו דרך אחרת לעשות את זה, פרט לעשות את זה בSQL.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "30:36",
+      "before": "אז נורא נורא קל להיות מסוגל לדבר עם דאטה בייסינג באס קיו אל.",
+      "after": "אז נורא נורא קל להיות מסוגל לדבר עם דאטה בייסינג בSQL.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "30:49",
+      "before": "אם אני לא יודע אס קיו אל ואני צריך לכתוב קוד בטייפ סקריפט כדי לגלות כדי להשיג את המידע הזה.",
+      "after": "אם אני לא יודע SQL ואני צריך לכתוב קוד בטייפ סקריפט כדי לגלות כדי להשיג את המידע הזה.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "33:28",
+      "before": "סופלייר מה יש בסופלייר? אגב אחת הפקודות אחת הפקודות החשובות. אם אני כבר עושה את זה אם אני כבר פה שאתם תעשו באס קיו אל זה דסק דסק זה קיצור של דיסקרייב.",
+      "after": "סופלייר מה יש בסופלייר? אגב אחת הפקודות אחת הפקודות החשובות. אם אני כבר עושה את זה אם אני כבר פה שאתם תעשו בSQL זה דסק דסק זה קיצור של דיסקרייב.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "38:44",
+      "before": "ברברת שאני כותב לא כתבתי פה אלא בתוך הקוד של האס קיו אל נכון? כן, רק הסיפור הזה. אז אנחנו נמשיך ככה.",
+      "after": "ברברת שאני כותב לא כתבתי פה אלא בתוך הקוד של הSQL נכון? כן, רק הסיפור הזה. אז אנחנו נמשיך ככה.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "43:18",
+      "before": "לדבר הזה קוראים יוניון.",
+      "after": "לדבר הזה קוראים UNION.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "43:43",
+      "before": "אני כותב יוניון ואז אני נותן עוד שאילתה.",
+      "after": "אני כותב UNION ואז אני נותן עוד שאילתה.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "43:53",
+      "before": "ואני גם לא עוצר פה, אני מוסיף יוניון.",
+      "after": "ואני גם לא עוצר פה, אני מוסיף UNION.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "45:13",
+      "before": "יוניון.",
+      "after": "UNION.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "45:52",
+      "before": "בוא נראה אם הוא יאפשר לי לעשות שאיפת יוניון.",
+      "after": "בוא נראה אם הוא יאפשר לי לעשות שאיפת UNION.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "47:48",
+      "before": "אבל ללא ספק תסכים איתי שתכף ניקח את תכף. גם נדגים אני לא יוכל לעשות יוניון לסלק לסי טי אי די לסלק לאדרינס. למה? כי הטיפוסים הם שונים לגמרי.",
+      "after": "אבל ללא ספק תסכים איתי שתכף ניקח את תכף. גם נדגים אני לא יוכל לעשות UNION לסלק לסי טי אי די לסלק לאדרינס. למה? כי הטיפוסים הם שונים לגמרי.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "48:34",
+      "before": "יוניון קארה.",
+      "after": "UNION קארה.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "48:51",
+      "before": "ביוניון.",
+      "after": "בUNION.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "49:31",
+      "before": "לרפיוז יוניון.",
+      "after": "לרפיוז UNION.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "51:14",
+      "before": "קולונס אז הנימבר קולוס מבחינת מיי אס קיו אל זה התנאי שהוא יאפשר לעשות את.",
+      "after": "קולונס אז הנימבר קולוס מבחינת מיי SQL זה התנאי שהוא יאפשר לעשות את.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "51:39",
+      "before": "יש דבר אחד מעניין ששווה לדעת על יוניון.",
+      "after": "יש דבר אחד מעניין ששווה לדעת על UNION.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "53:20",
+      "before": "כמה רשומות אני מצפה לקבל ביוניון.",
+      "after": "כמה רשומות אני מצפה לקבל בUNION.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "54:07",
+      "before": "זאת אומרת שאם הוא בשאילתה הזאת מוצא איזה שהוא ערך ומנסה לעשות יוניון עם ריזלט שגם מכיל את הערך הזה אז הוא לא יצרף את הערך מאריזת השני.",
+      "after": "זאת אומרת שאם הוא בשאילתה הזאת מוצא איזה שהוא ערך ומנסה לעשות UNION עם ריזלט שגם מכיל את הערך הזה אז הוא לא יצרף את הערך מאריזת השני.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "54:50",
+      "before": "אומר שניקח את השליטה הזו ובמקום יוניון אני אומר לו יוניון אול.",
+      "after": "אומר שניקח את השליטה הזו ובמקום UNION אני אומר לו UNION ALL.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "55:45",
+      "before": "זה, זה משהו זה משהו ששווה לזכור על יוניון. בוא נגיד שאם מראיין רוצה להתקיל אותכם ולשאול אותכם שאלה טריקית באקס קיו אל הוא יכול לתת לכם את הפינה הזאת זה ממש פינה כן זה ממש פינה באקסל שוב במיוחד גם אין המון שימוש ליוניום בסדר אין באמת המון שימוש ליווני, לפחות לא בדורינו יכול שפמיים.",
+      "after": "זה, זה משהו זה משהו ששווה לזכור על UNION. בוא נגיד שאם מראיין רוצה להתקיל אותכם ולשאול אותכם שאלה טריקית באקס קיו אל הוא יכול לתת לכם את הפינה הזאת זה ממש פינה כן זה ממש פינה באקסל שוב במיוחד גם אין המון שימוש ליוניום בסדר אין באמת המון שימוש ליווני, לפחות לא בדורינו יכול שפמיים.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "57:34",
+      "before": "תמונות עיוניון.",
+      "after": "תמונות עUNION.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "1:02:34",
+      "before": "מה שהפכת את האס קיו אל לשולט בתעשייה.",
+      "after": "מה שהפכת את הSQL לשולט בתעשייה.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "1:03:45",
+      "before": "אס קיו אל.",
+      "after": "SQL.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "1:27:18",
+      "before": "זה מספיק טוב, זה מספיק טוב לדעת את זה וזה גם הרבה פעמים תראו את זה ככה זה מאוד נהוג בעולם האס קיו אל לכתוב לייצר אליאסים כאלה קצרים של אות אחת משמות של טבלות.",
+      "after": "זה מספיק טוב, זה מספיק טוב לדעת את זה וזה גם הרבה פעמים תראו את זה ככה זה מאוד נהוג בעולם הSQL לכתוב לייצר אליאסים כאלה קצרים של אות אחת משמות של טבלות.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "2:01:28",
+      "before": "הפקודת אס קיו אל הזו שכתבנו יפה.",
+      "after": "הפקודת SQL הזו שכתבנו יפה.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "2:02:44",
+      "before": "זאת אומרת שבמאי אס קיו אל אם אני לא כותב אינר גויין זה כאילו כתבתי אם אני כותב ג' וינג בלי אינר זה כאילו כתבתי אינר ג'וינט.",
+      "after": "זאת אומרת שבמאי SQL אם אני לא כותב אינר גויין זה כאילו כתבתי אם אני כותב ג' וינג בלי אינר זה כאילו כתבתי אינר ג'וינט.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "2:16:41",
+      "before": "לקטגוריז ואני נעשה אינסרט.",
+      "after": "לקטגוריז ואני נעשה INSERT.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "2:18:38",
+      "before": "מסתבר שמה היה אס קיו אל לא תומך באוטר ג'ון.",
+      "after": "מסתבר שמה היה SQL לא תומך באוטר ג'ון.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "2:18:44",
+      "before": "למרות שהאס קיו אל מגדיר שצריך שיהיה. אבל מה האס קיו אל החליטו לא לתמוך?",
+      "after": "למרות שהSQL מגדיר שצריך שיהיה. אבל מה הSQL החליטו לא לתמוך?",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "2:20:49",
+      "before": "מה שאומר אמר זה בוא נעשה יוניון בין ללכת לארד.",
+      "after": "מה שאומר אמר זה בוא נעשה UNION בין ללכת לארד.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "2:21:09",
+      "before": "אני עושה יוניון.",
+      "after": "אני עושה UNION.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "2:21:26",
+      "before": "עכשיו השאלה היא מה אתם אומרים אני צריך יוניום או יוניון?",
+      "after": "עכשיו השאלה היא מה אתם אומרים אני צריך יוניום או UNION?",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "2:21:37",
+      "before": "ואמרנו ההבדל בין יוניון לא.",
+      "after": "ואמרנו ההבדל בין UNION לא.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "2:22:54",
+      "before": "ג'ונסון יוניון רייט.",
+      "after": "ג'ונסון UNION רייט.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "2:23:48",
+      "before": "אס קיו אל זה שפה שאוכלים בררה רק דובדבן בסדר כאילו זה לא איזה פיצר שנייס טואב זה המיי אס קיו אל זה הגון או קיי אז בואו תראו שאתם מצליחים לפתוח את התרגילים האלה.",
+      "after": "SQL זה שפה שאוכלים בררה רק דובדבן בסדר כאילו זה לא איזה פיצר שנייס טואב זה המיי SQL זה הגון או קיי אז בואו תראו שאתם מצליחים לפתוח את התרגילים האלה.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "2:57:10",
+      "before": "בסדר שימו לב האס קיו אל הזה זה כלי.",
+      "after": "בסדר שימו לב הSQL הזה זה כלי.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "3:00:26",
+      "before": "שימו לב שעד עכשיו ישבנו יומיים על הסלקס נעשה בתוך שעה את האינסרט אפד ודיליט בסדר.",
+      "after": "שימו לב שעד עכשיו ישבנו יומיים על הסלקס נעשה בתוך שעה את הINSERT אפד וDELETE בסדר.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "3:16:02",
+      "before": "אנחנו רוצים עכשיו לראות איך עושים אינסרט אפ דייט ודמיט.",
+      "after": "אנחנו רוצים עכשיו לראות איך עושים INSERT אפ דייט ודמיט.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "3:16:20",
+      "before": "0 4 אינסרט אנחנו נתחיל עם אינסרט.",
+      "after": "0 4 INSERT אנחנו נתחיל עם INSERT.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "3:17:13",
+      "before": "אני אומרת אינסרט אינטו.",
+      "after": "אני אומרת INSERT INTO.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "3:19:06",
+      "before": "אז אני אעשה אינסרט אינטרופוד.",
+      "after": "אז אני אעשה INSERT אינטרופוד.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "3:24:27",
+      "before": "אינסרט, ניו רקורד.",
+      "after": "INSERT, ניו רקורד.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "3:27:32",
+      "before": "זה בעצם רק אינסרט והוא לא. אין לו קונספט של לדרוס.",
+      "after": "זה בעצם רק INSERT והוא לא. אין לו קונספט של לדרוס.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "3:27:39",
+      "before": "כן לא באינסרט האינסרט יודע רק להוסיף רשומה.",
+      "after": "כן לא בINSERT הINSERT יודע רק להוסיף רשומה.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "3:27:54",
+      "before": "מה עוד נחמד באינסרט.",
+      "after": "מה עוד נחמד בINSERT.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "3:28:02",
+      "before": "אולי כן אינסרט.",
+      "after": "אולי כן INSERT.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "3:30:17",
+      "before": "מטאפור אינסרט מה עדיין שחזור?",
+      "after": "מטאפור INSERT מה עדיין שחזור?",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "3:35:29",
+      "before": "אז זה האינסרט יאללה.",
+      "after": "אז זה הINSERT יאללה.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "3:36:13",
+      "before": "אני אומר אפדייט.",
+      "after": "אני אומר UPDATE.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "3:43:51",
+      "before": "לא אתה יוצר טבלה אתה מכניס לעמודה שנקראת וורשן באפליקציה שלך באפליקציה שלך אתה עושה כל מה שאתה עושה אפדייט אז דבר ראשון אתה מכניס רשומה עם וורשן קודם.",
+      "after": "לא אתה יוצר טבלה אתה מכניס לעמודה שנקראת וורשן באפליקציה שלך באפליקציה שלך אתה עושה כל מה שאתה עושה UPDATE אז דבר ראשון אתה מכניס רשומה עם וורשן קודם.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "3:47:53",
+      "before": "פקודת אס קיו אל מאוד פשוטה הוא יכול לעשות נזקים מאוד מאוד גדולים. זה נורא נורא מסוכן בגלל זה. זה נורא נורא מסוכן לעבוד ישירות מול דאטהבס.",
+      "after": "פקודת SQL מאוד פשוטה הוא יכול לעשות נזקים מאוד מאוד גדולים. זה נורא נורא מסוכן בגלל זה. זה נורא נורא מסוכן לעבוד ישירות מול דאטהבס.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "3:48:39",
+      "before": "היה איזה אירוע לא מזמן שזה אייג'ינג יצר הפיל דאטה בייס פרודקשן. הנה אקסידנטי דיסטרייט פרודקשן דטה בייס אנד פירס דיי תמיד זה האידיליטי דה פרודקש אנד פריידי ניר זה כאילו זה זה סיוט שלא נתך כדוגמתו.",
+      "after": "היה איזה אירוע לא מזמן שזה אייג'ינג יצר הפיל דאטה בייס פרודקשן. הנה אקסידנטי דיסטרייט פרודקשן דטה בייס אנד פירס דיי תמיד זה האיDELETEי דה פרודקש אנד פריידי ניר זה כאילו זה זה סיוט שלא נתך כדוגמתו.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "3:49:44",
+      "before": "בכיף. אז זה הדיל אינסרט והאפדייט.",
+      "after": "בכיף. אז זה הדיל INSERT והUPDATE.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "3:52:14",
+      "before": "כן זה כאילו הכנה ליוזר. אז תראו, בוא נעשה כזה דבר אינסרט אני אני אכניס לרוזזה שורה ואני מחק אותה אםנטרולס.",
+      "after": "כן זה כאילו הכנה ליוזר. אז תראו, בוא נעשה כזה דבר INSERT אני אני אכניס לרוזזה שורה ואני מחק אותה אםנטרולס.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "3:52:54",
+      "before": "אז אני יכול להגיד לו דיליט.",
+      "after": "אז אני יכול להגיד לו DELETE.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "3:53:35",
+      "before": "חזיר תני מרוצה לשנות את הפעודת אינסרט חזרתי את השורה הזאת.",
+      "after": "חזיר תני מרוצה לשנות את הפעודת INSERT חזרתי את השורה הזאת.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "3:54:38",
+      "before": "יש לי הרשאה למחוק מהטבלה הזאת אני יכול למחוק כל רשומה או שימו לב וזה הדבר הכי מסוכן שקורה בדיליט דליט עם טייר טייבל עכשיו זה לא מפיל את הטבלה זה לא מוציא אותה מהסכם ה היא קיימת היא פשוט אני פשוט מוחק מהם את כל הרשומות לליד פרומ רולס.",
+      "after": "יש לי הרשאה למחוק מהטבלה הזאת אני יכול למחוק כל רשומה או שימו לב וזה הדבר הכי מסוכן שקורה בDELETE דליט עם טייר טייבל עכשיו זה לא מפיל את הטבלה זה לא מוציא אותה מהסכם ה היא קיימת היא פשוט אני פשוט מוחק מהם את כל הרשומות לליד פרומ רולס.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "3:55:56",
+      "before": "אעשה דיליט.",
+      "after": "אעשה DELETE.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "3:56:01",
+      "before": "לא כן זה סתם טבלה באס קיו אל אין לה היא לא יושבת בלינקוט ויש לה משמעות או משהו.",
+      "after": "לא כן זה סתם טבלה בSQL אין לה היא לא יושבת בלינקוט ויש לה משמעות או משהו.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 1,
+      "display_time": "3:59:03",
+      "before": "אוקיי, הוא הצליח לקרוא ועכשיו אני אגיד לו דיליט פרום רולס.",
+      "after": "אוקיי, הוא הצליח לקרוא ועכשיו אני אגיד לו DELETE פרום רולס.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 2,
+      "display_time": "00:35",
+      "before": "שזה דרופטייבל.",
+      "after": "שזה DROP TABLE.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 2,
+      "display_time": "01:36",
+      "before": "הפקודה היא דרופ טיבל.",
+      "after": "הפקודה היא DROP TABLE.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 2,
+      "display_time": "02:48",
+      "before": "עכשיו ברור לך שאתה לא עושה דרופ טייבל בחיים כאילו לא בחיים ביומיום שלך כן אני עושה את זה פה כי אני יודע שהנוטמנט הזה יש לי את הקובץ אס קיו אל של אדם.",
+      "after": "עכשיו ברור לך שאתה לא עושה DROP TABLE בחיים כאילו לא בחיים ביומיום שלך כן אני עושה את זה פה כי אני יודע שהנוטמנט הזה יש לי את הקובץ SQL של אדם.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 2,
+      "display_time": "03:19",
+      "before": "ברור שיש סיבה שזה שם כי עוד פעם כל הדרך שלנו לתקשר עם הדאטה בייס היא אך ורק דרך אס קיו אל. הוא לא מכיר שום שפה אחרת.",
+      "after": "ברור שיש סיבה שזה שם כי עוד פעם כל הדרך שלנו לתקשר עם הדאטה בייס היא אך ורק דרך SQL. הוא לא מכיר שום שפה אחרת.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    },
+    {
+      "part": 2,
+      "display_time": "04:32",
+      "before": "ואני אעשה לכם שיעורי בית אחר כך בסדר באס קיו אל ושיעור הבא איזה כיף בכיתה.",
+      "after": "ואני אעשה לכם שיעורי בית אחר כך בסדר בSQL ושיעור הבא איזה כיף בכיתה.",
+      "evidence": "clear SQL technical spelling and matching public course code; DROP TABLE from explicit local transcript context"
+    }
+  ],
+  "public_code": "https://github.com/shaharsol/jb-45800-9/tree/6d51bff12cb2737c8192b9d2cffff9db6237af2d/2026-11-22-SQL",
+  "audio_review": false,
+  "parts": [
+    {
+      "chronological_part": 1,
+      "sylla_slot": 2,
+      "video": "2026-11-22-part-01-sylla-02.mp4",
+      "video_size_bytes": 1175323398,
+      "video_sha256": "e4d46242efc2491763ca830645e8b4fae1a2f788d578c70f421cd5eaff1638d6",
+      "duration_seconds": 14400.064,
+      "start_time_utc": "2026-11-22T14:50Z",
+      "decode": "5s_start_middle_end_video_audio_passed",
+      "transcript": "תמלול/2026-11-22-part-01-official.txt",
+      "transcript_sha256": "8cd623d8955084f9149470c334d1cb42ccaaafd966f59f7901b750972d245de1",
+      "clean_transcript": "תמלול/2026-11-22-part-01-clean.txt",
+      "clean_sha256": "876ad866264fa2de3bea96645ecb4c8b1b18c6b8b6cd6ce420b762656a4dfab0",
+      "cue_count": 1835,
+      "first_display_time": "09:06",
+      "last_display_time": "3:59:53",
+      "all_display_times_unchanged": true,
+      "text_matches_raw_ui_capture": true
+    },
+    {
+      "chronological_part": 2,
+      "sylla_slot": 1,
+      "video": "2026-11-22-part-02-sylla-01.mp4",
+      "video_size_bytes": 30119280,
+      "video_sha256": "4d45c9149ce78f0d767411ae03b83b6a727b27d7850c3bacd8d5bf9d5527ba2b",
+      "duration_seconds": 379.52,
+      "start_time_utc": "2026-11-22T18:50Z",
+      "decode": "full_video_audio_passed",
+      "transcript": "תמלול/2026-11-22-part-02-official.txt",
+      "transcript_sha256": "6914708ea6f0367e89034b72bc0f2118590af41e0241a956f17e267f8fb85a7a",
+      "clean_transcript": "תמלול/2026-11-22-part-02-clean.txt",
+      "clean_sha256": "3af4fdfbd998fd2809c8a7237149df8b71e8ce2d2c92aea5103f86d20815d4c8",
+      "cue_count": 81,
+      "first_display_time": "00:05",
+      "last_display_time": "06:16",
+      "all_display_times_unchanged": true,
+      "text_matches_raw_ui_capture": true
+    }
+  ]
+}
